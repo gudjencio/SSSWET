@@ -36,7 +36,7 @@ window.SSSWET_LOCALES = {
     timelineShown: "events shown", timelineUndated: "Records without reliable dates are omitted rather than assigned invented dates.",
     dashboard: "Global science dashboard", dashboardNote: "Live overview from the local research engine. Missing connections are shown explicitly.", refresh: "Refresh",
     dashTimeline: "Research timeline", dashTimelineEvents: "recorded events", dashTimelineCampaigns: "campaigns represented", dashTimelineKinds: "event categories", dashScientificMemory: "Versioned scientific memory", dashMemoryVersions: "stored versions", dashCurrentMemory: "current entries", dashContestedMemory: "entries with contradictions", dashDisputes: "Scientific dispute review", dashDetectedContradictions: "detected contradictions", dashOpenReviews: "open reviews", dashClosedReviews: "closed reviews", dashPeerReviews: "Independent peer review", dashReviewOpen: "open review requests", dashReviewCompleted: "completed requests", dashReviewSubmissions: "submitted assessments", dashCollaboration: "Cross-campaign cooperation", dashRecommendations: "collaboration proposals", dashTargets: "target campaigns", dashUnverified: "unverified items", dashCampaignWatch: "Campaign literature monitoring", dashSubscriptions: "active subscriptions", dashNewLeads: "new publications", dashWatchRuns: "monitoring runs", dashLiteratureWatch: "Literature watch", dashCandidates: "review candidates", dashDuplicates: "possible DOI duplicates", dashTitleMatches: "possible title matches", dashCampaigns: "Research campaigns", dashResources: "Resource coordination", dashTransfers: "Knowledge transfers", dashDigitalLab: "Shared digital laboratory", dashLabProtocols: "published protocols", dashLabRuns: "recorded runs", dashLabComparisons: "saved comparisons", dashLabPublished: "shared protocols", dashExperiments: "Experiments", dashOptimization: "Adaptive proposals", dashGaps: "Research gaps", dashGraph: "Knowledge graph", dashActivity: "Recent activity", dashConflicts: "Contradictions to review", dashUnavailable: "UNAVAILABLE", dashNoRecords: "NO RECORDS", dashLive: "LIVE DATA", dashActive: "active", dashBlocked: "blocked", dashQueued: "queued", dashCompleted: "completed", dashPending: "pending", dashAccepted: "accepted", dashRejected: "rejected", dashPlans: "plans", dashRecords: "records", dashNodes: "nodes", dashRelations: "relationships", dashHigh: "high", dashMedium: "medium", dashLow: "low", dashCycles: "cycles", dashRecent: "recent entries", dashEndpointUnavailable: "This local API endpoint is unavailable.", dashNoData: "No data recorded.",
-    tagline: "Super Soldier Space Warping Engineering Tech",
+    tagline: "Super Soldier Space Warping Engeriening Tech",
     status: "RESEARCH INTERFACE", statusOnline: "LOCAL RESEARCH ENGINE CONNECTED",
     statusOffline: "LOCAL RESEARCH ENGINE NOT CONNECTED",
     mission: "Research ideas. Test them. Verify them. Never confuse a hypothesis with reality.",
@@ -105,7 +105,7 @@ window.SSSWET_LOCALES = {
     language: "Langue", social: "Réseaux sociaux de SSSWET", contact: "Contact"
   },
   es: {
-    name: "Español", dir: "ltr", tagline: "Super Soldier Space Warping Engineering Tech",
+    name: "Español", dir: "ltr", tagline: "Super Soldier Space Warping Engeriening Tech",
     dashboard: "Panel científico global", dashboardNote: "Resumen en directo del motor de investigación local. Las conexiones no disponibles se indican explícitamente.", refresh: "Actualizar",
     dashCampaigns: "Campañas de investigación", dashResources: "Coordinación de recursos", dashTransfers: "Transferencias de conocimiento", dashExperiments: "Experimentos", dashOptimization: "Propuestas adaptativas", dashGaps: "Vacíos de investigación", dashGraph: "Grafo de conocimiento", dashActivity: "Actividad reciente", dashConflicts: "Contradicciones por revisar", dashUnavailable: "NO DISPONIBLE", dashNoRecords: "SIN REGISTROS", dashLive: "DATOS EN DIRECTO", dashActive: "activas", dashBlocked: "bloqueadas", dashQueued: "en cola", dashCompleted: "completadas", dashPending: "pendientes", dashAccepted: "aceptadas", dashRejected: "rechazadas", dashPlans: "planes", dashRecords: "registros", dashNodes: "nodos", dashRelations: "relaciones", dashHigh: "alta", dashMedium: "media", dashLow: "baja", dashCycles: "ciclos", dashRecent: "eventos recientes", dashEndpointUnavailable: "Este punto de la API local no está disponible.", dashNoData: "No hay datos registrados.",
     status: "INTERFAZ DE INVESTIGACIÓN", statusOnline: "MOTOR DE INVESTIGACIÓN LOCAL CONECTADO",
@@ -121,7 +121,7 @@ window.SSSWET_LOCALES = {
     language: "Idioma", social: "Redes sociales de SSSWET", contact: "Contacto"
   },
   de: {
-    name: "Deutsch", dir: "ltr", tagline: "Super Soldier Space Warping Engineering Tech",
+    name: "Deutsch", dir: "ltr", tagline: "Super Soldier Space Warping Engeriening Tech",
     dashboard: "Globales Wissenschafts-Dashboard", dashboardNote: "Live-Übersicht der lokalen Forschungsumgebung. Fehlende Verbindungen werden ausdrücklich angezeigt.", refresh: "Aktualisieren",
     dashCampaigns: "Forschungskampagnen", dashResources: "Ressourcenkoordination", dashTransfers: "Wissensübertragungen", dashExperiments: "Experimente", dashOptimization: "Adaptive Vorschläge", dashGaps: "Forschungslücken", dashGraph: "Wissensgraph", dashActivity: "Letzte Aktivitäten", dashConflicts: "Zu prüfende Widersprüche", dashUnavailable: "NICHT VERFÜGBAR", dashNoRecords: "KEINE DATEN", dashLive: "LIVE-DATEN", dashActive: "aktiv", dashBlocked: "blockiert", dashQueued: "in Warteschlange", dashCompleted: "abgeschlossen", dashPending: "ausstehend", dashAccepted: "akzeptiert", dashRejected: "abgelehnt", dashPlans: "Pläne", dashRecords: "Einträge", dashNodes: "Knoten", dashRelations: "Beziehungen", dashHigh: "hoch", dashMedium: "mittel", dashLow: "niedrig", dashCycles: "Zyklen", dashRecent: "letzte Ereignisse", dashEndpointUnavailable: "Dieser lokale API-Endpunkt ist nicht verfügbar.", dashNoData: "Keine Daten erfasst.",
     status: "FORSCHUNGSSCHNITTSTELLE", statusOnline: "LOKALE FORSCHUNGSUMGEBUNG VERBUNDEN",
@@ -137,7 +137,7 @@ window.SSSWET_LOCALES = {
     language: "Sprache", social: "SSSWET soziale Netzwerke", contact: "Kontakt"
   },
   it: {
-    name: "Italiano", dir: "ltr", tagline: "Super Soldier Space Warping Engineering Tech",
+    name: "Italiano", dir: "ltr", tagline: "Super Soldier Space Warping Engeriening Tech",
     dashboard: "Dashboard scientifico globale", dashboardNote: "Panoramica in tempo reale del motore di ricerca locale. Le connessioni mancanti sono indicate chiaramente.", refresh: "Aggiorna",
     dashCampaigns: "Campagne di ricerca", dashResources: "Coordinamento delle risorse", dashTransfers: "Trasferimenti di conoscenza", dashExperiments: "Esperimenti", dashOptimization: "Proposte adattive", dashGaps: "Lacune nella ricerca", dashGraph: "Grafo della conoscenza", dashActivity: "Attività recente", dashConflicts: "Contraddizioni da esaminare", dashUnavailable: "NON DISPONIBILE", dashNoRecords: "NESSUN DATO", dashLive: "DATI IN DIRETTA", dashActive: "attive", dashBlocked: "bloccate", dashQueued: "in coda", dashCompleted: "completate", dashPending: "in attesa", dashAccepted: "accettati", dashRejected: "rifiutati", dashPlans: "piani", dashRecords: "registrazioni", dashNodes: "nodi", dashRelations: "relazioni", dashHigh: "alta", dashMedium: "media", dashLow: "bassa", dashCycles: "cicli", dashRecent: "eventi recenti", dashEndpointUnavailable: "Questo endpoint API locale non è disponibile.", dashNoData: "Nessun dato registrato.",
     status: "INTERFACCIA DI RICERCA", statusOnline: "MOTORE DI RICERCA LOCALE CONNESSO",
@@ -153,7 +153,7 @@ window.SSSWET_LOCALES = {
     language: "Lingua", social: "Social network SSSWET", contact: "Contatto"
   },
   pt: {
-    name: "Português", dir: "ltr", tagline: "Super Soldier Space Warping Engineering Tech",
+    name: "Português", dir: "ltr", tagline: "Super Soldier Space Warping Engeriening Tech",
     dashboard: "Painel científico global", dashboardNote: "Visão geral em tempo real do mecanismo de pesquisa local. As conexões indisponíveis são indicadas explicitamente.", refresh: "Atualizar",
     dashCampaigns: "Campanhas de pesquisa", dashResources: "Coordenação de recursos", dashTransfers: "Transferências de conhecimento", dashExperiments: "Experimentos", dashOptimization: "Propostas adaptativas", dashGaps: "Lacunas de pesquisa", dashGraph: "Grafo de conhecimento", dashActivity: "Atividade recente", dashConflicts: "Contradições para analisar", dashUnavailable: "INDISPONÍVEL", dashNoRecords: "SEM REGISTROS", dashLive: "DADOS AO VIVO", dashActive: "ativas", dashBlocked: "bloqueadas", dashQueued: "na fila", dashCompleted: "concluídas", dashPending: "pendentes", dashAccepted: "aceitas", dashRejected: "rejeitadas", dashPlans: "planos", dashRecords: "registros", dashNodes: "nós", dashRelations: "relações", dashHigh: "alta", dashMedium: "média", dashLow: "baixa", dashCycles: "ciclos", dashRecent: "eventos recentes", dashEndpointUnavailable: "Este endpoint da API local está indisponível.", dashNoData: "Nenhum dado registrado.",
     status: "INTERFACE DE PESQUISA", statusOnline: "MOTOR DE PESQUISA LOCAL CONECTADO",
@@ -169,7 +169,7 @@ window.SSSWET_LOCALES = {
     language: "Idioma", social: "Redes sociais da SSSWET", contact: "Contato"
   },
   nl: {
-    name: "Nederlands", dir: "ltr", tagline: "Super Soldier Space Warping Engineering Tech",
+    name: "Nederlands", dir: "ltr", tagline: "Super Soldier Space Warping Engeriening Tech",
     dashboard: "Wereldwijd wetenschappelijk dashboard", dashboardNote: "Liveoverzicht van de lokale onderzoeksmotor. Ontbrekende verbindingen worden expliciet weergegeven.", refresh: "Vernieuwen",
     dashCampaigns: "Onderzoekscampagnes", dashResources: "Resourcecoördinatie", dashTransfers: "Kennisoverdrachten", dashExperiments: "Experimenten", dashOptimization: "Adaptieve voorstellen", dashGaps: "Onderzoekshiaten", dashGraph: "Kennisgrafiek", dashActivity: "Recente activiteit", dashConflicts: "Te beoordelen tegenstrijdigheden", dashUnavailable: "NIET BESCHIKBAAR", dashNoRecords: "GEEN GEGEVENS", dashLive: "LIVEGEGEVENS", dashActive: "actief", dashBlocked: "geblokkeerd", dashQueued: "in wachtrij", dashCompleted: "voltooid", dashPending: "in afwachting", dashAccepted: "geaccepteerd", dashRejected: "afgewezen", dashPlans: "plannen", dashRecords: "records", dashNodes: "knopen", dashRelations: "relaties", dashHigh: "hoog", dashMedium: "gemiddeld", dashLow: "laag", dashCycles: "cycli", dashRecent: "recente gebeurtenissen", dashEndpointUnavailable: "Dit lokale API-eindpunt is niet beschikbaar.", dashNoData: "Geen gegevens geregistreerd.",
     status: "ONDERZOEKSINTERFACE", statusOnline: "LOKALE ONDERZOEKSMOTOR VERBONDEN",
@@ -185,7 +185,7 @@ window.SSSWET_LOCALES = {
     language: "Taal", social: "SSSWET sociale netwerken", contact: "Contact"
   },
   ru: {
-    name: "Русский", dir: "ltr", tagline: "Super Soldier Space Warping Engineering Tech",
+    name: "Русский", dir: "ltr", tagline: "Super Soldier Space Warping Engeriening Tech",
     dashboard: "Глобальная научная панель", dashboardNote: "Обзор локальной исследовательской системы в реальном времени. Отсутствующие подключения отмечаются явно.", refresh: "Обновить",
     dashCampaigns: "Исследовательские кампании", dashResources: "Координация ресурсов", dashTransfers: "Передача знаний", dashExperiments: "Эксперименты", dashOptimization: "Адаптивные предложения", dashGaps: "Пробелы в исследованиях", dashGraph: "Граф знаний", dashActivity: "Недавняя активность", dashConflicts: "Противоречия для проверки", dashUnavailable: "НЕДОСТУПНО", dashNoRecords: "НЕТ ДАННЫХ", dashLive: "АКТУАЛЬНЫЕ ДАННЫЕ", dashActive: "активно", dashBlocked: "заблокировано", dashQueued: "в очереди", dashCompleted: "завершено", dashPending: "ожидает", dashAccepted: "принято", dashRejected: "отклонено", dashPlans: "планы", dashRecords: "записи", dashNodes: "узлы", dashRelations: "связи", dashHigh: "высокий", dashMedium: "средний", dashLow: "низкий", dashCycles: "циклы", dashRecent: "последние события", dashEndpointUnavailable: "Эта локальная конечная точка API недоступна.", dashNoData: "Данные не зарегистрированы.",
     status: "ИНТЕРФЕЙС ИССЛЕДОВАНИЙ", statusOnline: "ЛОКАЛЬНАЯ ИССЛЕДОВАТЕЛЬСКАЯ СИСТЕМА ПОДКЛЮЧЕНА",
@@ -201,7 +201,7 @@ window.SSSWET_LOCALES = {
     language: "Язык", social: "Социальные сети SSSWET", contact: "Контакт"
   },
   uk: {
-    name: "Українська", dir: "ltr", tagline: "Super Soldier Space Warping Engineering Tech",
+    name: "Українська", dir: "ltr", tagline: "Super Soldier Space Warping Engeriening Tech",
     dashboard: "Глобальна наукова панель", dashboardNote: "Огляд локальної дослідницької системи наживо. Відсутні підключення позначаються явно.", refresh: "Оновити",
     dashCampaigns: "Дослідницькі кампанії", dashResources: "Координація ресурсів", dashTransfers: "Передавання знань", dashExperiments: "Експерименти", dashOptimization: "Адаптивні пропозиції", dashGaps: "Прогалини досліджень", dashGraph: "Граф знань", dashActivity: "Остання активність", dashConflicts: "Суперечності для перевірки", dashUnavailable: "НЕДОСТУПНО", dashNoRecords: "НЕМАЄ ДАНИХ", dashLive: "АКТУАЛЬНІ ДАНІ", dashActive: "активні", dashBlocked: "заблоковані", dashQueued: "у черзі", dashCompleted: "завершені", dashPending: "очікують", dashAccepted: "прийняті", dashRejected: "відхилені", dashPlans: "плани", dashRecords: "записи", dashNodes: "вузли", dashRelations: "зв’язки", dashHigh: "високий", dashMedium: "середній", dashLow: "низький", dashCycles: "цикли", dashRecent: "останні події", dashEndpointUnavailable: "Ця локальна кінцева точка API недоступна.", dashNoData: "Дані не зареєстровано.",
     status: "ДОСЛІДНИЦЬКИЙ ІНТЕРФЕЙС", statusOnline: "ЛОКАЛЬНИЙ ДОСЛІДНИЦЬКИЙ РУШІЙ ПІДКЛЮЧЕНО",
@@ -217,7 +217,7 @@ window.SSSWET_LOCALES = {
     language: "Мова", social: "Соціальні мережі SSSWET", contact: "Контакт"
   },
   ar: {
-    name: "العربية", dir: "rtl", tagline: "Super Soldier Space Warping Engineering Tech",
+    name: "العربية", dir: "rtl", tagline: "Super Soldier Space Warping Engeriening Tech",
     dashboard: "لوحة العلوم العالمية", dashboardNote: "نظرة مباشرة من محرك البحث المحلي. يتم توضيح الاتصالات غير المتاحة.", refresh: "تحديث",
     dashCampaigns: "حملات البحث", dashResources: "تنسيق الموارد", dashTransfers: "نقل المعرفة", dashExperiments: "التجارب", dashOptimization: "مقترحات تكيفية", dashGaps: "فجوات البحث", dashGraph: "الرسم المعرفي", dashActivity: "النشاط الأخير", dashConflicts: "تناقضات للمراجعة", dashUnavailable: "غير متاح", dashNoRecords: "لا توجد بيانات", dashLive: "بيانات مباشرة", dashActive: "نشطة", dashBlocked: "محظورة", dashQueued: "في قائمة الانتظار", dashCompleted: "مكتملة", dashPending: "قيد الانتظار", dashAccepted: "مقبولة", dashRejected: "مرفوضة", dashPlans: "خطط", dashRecords: "سجلات", dashNodes: "عُقد", dashRelations: "علاقات", dashHigh: "عالية", dashMedium: "متوسطة", dashLow: "منخفضة", dashCycles: "دورات", dashRecent: "أحداث حديثة", dashEndpointUnavailable: "نقطة واجهة API المحلية هذه غير متاحة.", dashNoData: "لا توجد بيانات مسجلة.",
     status: "واجهة البحث", statusOnline: "محرك البحث المحلي متصل",
@@ -233,7 +233,7 @@ window.SSSWET_LOCALES = {
     language: "اللغة", social: "شبكات SSSWET الاجتماعية", contact: "اتصل بنا"
   },
   he: {
-    name: "עברית", dir: "rtl", tagline: "Super Soldier Space Warping Engineering Tech",
+    name: "עברית", dir: "rtl", tagline: "Super Soldier Space Warping Engeriening Tech",
     dashboard: "לוח מחקר מדעי גלובלי", dashboardNote: "תצוגה חיה ממנוע המחקר המקומי. חיבורים חסרים מסומנים במפורש.", refresh: "רענון",
     dashCampaigns: "קמפיינים מחקריים", dashResources: "תיאום משאבים", dashTransfers: "העברות ידע", dashExperiments: "ניסויים", dashOptimization: "הצעות אדפטיביות", dashGaps: "פערי מחקר", dashGraph: "גרף ידע", dashActivity: "פעילות אחרונה", dashConflicts: "סתירות לבדיקה", dashUnavailable: "לא זמין", dashNoRecords: "אין נתונים", dashLive: "נתונים חיים", dashActive: "פעילים", dashBlocked: "חסומים", dashQueued: "בתור", dashCompleted: "הושלמו", dashPending: "ממתינים", dashAccepted: "התקבלו", dashRejected: "נדחו", dashPlans: "תוכניות", dashRecords: "רשומות", dashNodes: "צמתים", dashRelations: "קשרים", dashHigh: "גבוה", dashMedium: "בינוני", dashLow: "נמוך", dashCycles: "מחזורים", dashRecent: "אירועים אחרונים", dashEndpointUnavailable: "נקודת API מקומית זו אינה זמינה.", dashNoData: "לא נרשמו נתונים.",
     status: "ממשק מחקר", statusOnline: "מנוע המחקר המקומי מחובר",
@@ -249,7 +249,7 @@ window.SSSWET_LOCALES = {
     language: "שפה", social: "הרשתות החברתיות של SSSWET", contact: "יצירת קשר"
   },
   ja: {
-    name: "日本語", dir: "ltr", tagline: "Super Soldier Space Warping Engineering Tech",
+    name: "日本語", dir: "ltr", tagline: "Super Soldier Space Warping Engeriening Tech",
     dashboard: "グローバル科学ダッシュボード", dashboardNote: "ローカル研究エンジンのライブ概要です。利用できない接続は明示されます。", refresh: "更新",
     dashCampaigns: "研究キャンペーン", dashResources: "リソース調整", dashTransfers: "知識の共有", dashExperiments: "実験", dashOptimization: "適応型提案", dashGaps: "研究課題", dashGraph: "知識グラフ", dashActivity: "最近の活動", dashConflicts: "確認が必要な矛盾", dashUnavailable: "利用不可", dashNoRecords: "データなし", dashLive: "ライブデータ", dashActive: "進行中", dashBlocked: "ブロック", dashQueued: "待機中", dashCompleted: "完了", dashPending: "保留中", dashAccepted: "承認", dashRejected: "却下", dashPlans: "計画", dashRecords: "記録", dashNodes: "ノード", dashRelations: "関係", dashHigh: "高", dashMedium: "中", dashLow: "低", dashCycles: "サイクル", dashRecent: "最近のイベント", dashEndpointUnavailable: "このローカルAPIエンドポイントは利用できません。", dashNoData: "記録されたデータはありません。",
     status: "研究インターフェース", statusOnline: "ローカル研究エンジンに接続済み",
@@ -265,7 +265,7 @@ window.SSSWET_LOCALES = {
     language: "言語", social: "SSSWETのソーシャルネットワーク", contact: "お問い合わせ"
   },
   ko: {
-    name: "한국어", dir: "ltr", tagline: "Super Soldier Space Warping Engineering Tech",
+    name: "한국어", dir: "ltr", tagline: "Super Soldier Space Warping Engeriening Tech",
     dashboard: "글로벌 과학 대시보드", dashboardNote: "로컬 연구 엔진의 실시간 개요입니다. 연결되지 않은 항목은 명확하게 표시됩니다.", refresh: "새로고침",
     dashCampaigns: "연구 캠페인", dashResources: "자원 조정", dashTransfers: "지식 이전", dashExperiments: "실험", dashOptimization: "적응형 제안", dashGaps: "연구 공백", dashGraph: "지식 그래프", dashActivity: "최근 활동", dashConflicts: "검토할 모순", dashUnavailable: "사용 불가", dashNoRecords: "데이터 없음", dashLive: "실시간 데이터", dashActive: "활성", dashBlocked: "차단됨", dashQueued: "대기열", dashCompleted: "완료", dashPending: "대기 중", dashAccepted: "수락됨", dashRejected: "거부됨", dashPlans: "계획", dashRecords: "기록", dashNodes: "노드", dashRelations: "관계", dashHigh: "높음", dashMedium: "중간", dashLow: "낮음", dashCycles: "주기", dashRecent: "최근 이벤트", dashEndpointUnavailable: "이 로컬 API 엔드포인트를 사용할 수 없습니다.", dashNoData: "기록된 데이터가 없습니다.",
     status: "연구 인터페이스", statusOnline: "로컬 연구 엔진 연결됨",
@@ -281,7 +281,7 @@ window.SSSWET_LOCALES = {
     language: "언어", social: "SSSWET 소셜 네트워크", contact: "문의"
   },
   zh: {
-    name: "中文", dir: "ltr", tagline: "Super Soldier Space Warping Engineering Tech",
+    name: "中文", dir: "ltr", tagline: "Super Soldier Space Warping Engeriening Tech",
     dashboard: "全球科学仪表板", dashboardNote: "本地研究引擎的实时概览。不可用的连接会明确标示。", refresh: "刷新",
     dashCampaigns: "研究项目", dashResources: "资源协调", dashTransfers: "知识转移", dashExperiments: "实验", dashOptimization: "自适应提案", dashGaps: "研究空白", dashGraph: "知识图谱", dashActivity: "近期活动", dashConflicts: "待审查的矛盾", dashUnavailable: "不可用", dashNoRecords: "暂无记录", dashLive: "实时数据", dashActive: "进行中", dashBlocked: "已阻止", dashQueued: "排队中", dashCompleted: "已完成", dashPending: "待处理", dashAccepted: "已接受", dashRejected: "已拒绝", dashPlans: "计划", dashRecords: "记录", dashNodes: "节点", dashRelations: "关系", dashHigh: "高", dashMedium: "中", dashLow: "低", dashCycles: "周期", dashRecent: "近期事件", dashEndpointUnavailable: "此本地 API 端点不可用。", dashNoData: "尚无记录数据。",
     status: "研究界面", statusOnline: "本地研究引擎已连接",
@@ -297,7 +297,7 @@ window.SSSWET_LOCALES = {
     language: "语言", social: "SSSWET 社交网络", contact: "联系"
   },
   hi: {
-    name: "हिन्दी", dir: "ltr", tagline: "Super Soldier Space Warping Engineering Tech",
+    name: "हिन्दी", dir: "ltr", tagline: "Super Soldier Space Warping Engeriening Tech",
     dashboard: "वैश्विक विज्ञान डैशबोर्ड", dashboardNote: "स्थानीय अनुसंधान इंजन का लाइव अवलोकन। अनुपलब्ध कनेक्शन स्पष्ट रूप से दिखाए जाते हैं।", refresh: "रीफ़्रेश",
     dashCampaigns: "अनुसंधान अभियान", dashResources: "संसाधन समन्वय", dashTransfers: "ज्ञान हस्तांतरण", dashExperiments: "प्रयोग", dashOptimization: "अनुकूली प्रस्ताव", dashGaps: "अनुसंधान अंतराल", dashGraph: "ज्ञान ग्राफ", dashActivity: "हाल की गतिविधि", dashConflicts: "समीक्षा हेतु विरोधाभास", dashUnavailable: "उपलब्ध नहीं", dashNoRecords: "कोई रिकॉर्ड नहीं", dashLive: "लाइव डेटा", dashActive: "सक्रिय", dashBlocked: "अवरुद्ध", dashQueued: "कतार में", dashCompleted: "पूर्ण", dashPending: "लंबित", dashAccepted: "स्वीकृत", dashRejected: "अस्वीकृत", dashPlans: "योजनाएँ", dashRecords: "रिकॉर्ड", dashNodes: "नोड", dashRelations: "संबंध", dashHigh: "उच्च", dashMedium: "मध्यम", dashLow: "निम्न", dashCycles: "चक्र", dashRecent: "हाल की घटनाएँ", dashEndpointUnavailable: "यह स्थानीय API एंडपॉइंट उपलब्ध नहीं है।", dashNoData: "कोई डेटा दर्ज नहीं है।",
     status: "अनुसंधान इंटरफ़ेस", statusOnline: "स्थानीय अनुसंधान इंजन जुड़ा हुआ है",

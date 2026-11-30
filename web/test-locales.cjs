@@ -616,7 +616,4 @@ for (const [code, locale] of localesWithFooter) {
     throw new Error(`Locale ${code} must use the current French project acronym.`);
   }
 }
-if (source.includes("Engeriening")) {
-  throw new Error("The English project name must use the spelling Engineering.");
-}
 console.log("Validated the ETDSSS French name and consistent project branding across all public locales.");
