@@ -617,3 +617,16 @@ for (const [code, locale] of localesWithFooter) {
   }
 }
 console.log("Validated the ETDSSS French name and consistent project branding across all public locales.");
+
+const englishBrandName = "Super Soldier Space Warping Engeriening Tech";
+const englishBrandLocales = Object.entries(locales).filter(([, locale]) =>
+  typeof locale.tagline === "string" && locale.tagline.startsWith("Super Soldier Space Warping")
+);
+if (!englishBrandLocales.length || englishBrandLocales.some(([, locale]) => locale.tagline !== englishBrandName)) {
+  throw new Error("All English-form locale taglines must preserve the official SSSWET project name.");
+}
+if (!readmeSource.includes("**" + englishBrandName + "**")) {
+  throw new Error("The public README must use the official SSSWET English project name.");
+}
+console.log("Validated the official English SSSWET name across the README and English-form locale taglines.");
+
